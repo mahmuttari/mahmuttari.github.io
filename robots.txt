@@ -1,5 +1,0 @@
-# Arama motorları ve yapay zekâ aramaları (OAI-SearchBot, PerplexityBot, Claude-SearchBot vb.) dahil herkese açık
-User-agent: *
-Allow: /
-
-Sitemap: https://mahmuttari.github.io/sitemap.xml
