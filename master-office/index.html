@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://mahmuttari.github.io/master-office/">
 <title>Master Office</title>
-<meta name="description" content="PDF, Word, Excel ve PowerPoint aç; PDF birleştir, böl, imzala ve dönüştür. Belgelerin telefonunda kalır.">
+<meta name="description" content="PDF, Word, Excel ve PowerPoint aç; PDF düzenle, birleştir, böl, imzala ve dönüştür. Belgelerin telefonunda kalır.">
 <link rel="icon" href="simge.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="Master Office">
-<meta property="og:description" content="PDF, Word, Excel ve PowerPoint aç; PDF birleştir, böl, imzala ve dönüştür.">
+<meta property="og:description" content="PDF, Word, Excel ve PowerPoint aç; PDF düzenle, birleştir, böl, imzala ve dönüştür.">
 <meta property="og:url" content="https://mahmuttari.github.io/master-office/">
 <meta property="og:image" content="https://mahmuttari.github.io/master-office/tanitim.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://marfen.com.tr/#firma","name":"MARFEN","url":"https://marfen.com.tr"},
-{"@type":"MobileApplication","name":"Master Office","url":"https://mahmuttari.github.io/master-office/","description":"PDF, Word, Excel ve PowerPoint aç; PDF birleştir, böl, imzala ve dönüştür.","operatingSystem":"Android","applicationCategory":"BusinessApplication","inLanguage":["tr","en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"image":"https://mahmuttari.github.io/master-office/tanitim.png","author":{"@id":"https://marfen.com.tr/#firma"}}
+{"@type":"MobileApplication","name":"Master Office","url":"https://mahmuttari.github.io/master-office/","description":"PDF, Word, Excel ve PowerPoint aç; PDF düzenle, birleştir, böl, imzala ve dönüştür.","operatingSystem":"Android, iOS","applicationCategory":"BusinessApplication","inLanguage":["tr","en"],"isAccessibleForFree":true,"sameAs":["https://play.google.com/store/apps/details?id=com.ofivora.app","https://apps.apple.com/app/id6833282931"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"image":"https://mahmuttari.github.io/master-office/tanitim.png","author":{"@id":"https://marfen.com.tr/#firma"}}
 ]}
 </script>
 <style>
@@ -33,23 +33,57 @@ h2{font-size:1.2em;margin:0 0 4px}
 ul{margin:6px 0;padding-left:1.2em}
 a{color:var(--accent)}
 small{color:var(--soft)}
+.magaza{display:flex;flex-wrap:wrap;gap:12px}
+.magaza a{flex:1 1 220px;text-align:center;background:#17694C;color:#fff;font-weight:700;text-decoration:none;border-radius:16px;padding:13px 18px}
+a:focus-visible,.ekranlar:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ekranlar{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}
+.ekranlar img{flex:none;width:230px;height:auto;border-radius:18px;scroll-snap-align:start}
 </style>
 </head>
 <body>
 <main>
 <h1><img src="simge.png" alt="" width="64" height="64">Master Office</h1>
 <img class="tanitim" src="tanitim.png" alt="Master Office: tüm belgelerin tek uygulamada" width="1024" height="500">
-<p>PDF, Word, Excel, PowerPoint, TXT ve ZIP/RAR dosyalarını aç; PDF'leri birleştir, böl, imzala ve dönüştür.
+<p>PDF, Word, Excel, PowerPoint, TXT ve ZIP/RAR dosyalarını aç; PDF'leri düzenle, birleştir, böl, imzala ve dönüştür.
 Belgelerin telefonunda açılır, hiçbir yere yüklenmez. Bütün araçlar internet olmadan çalışır.</p>
+<div class="magaza">
+<a href="https://play.google.com/store/apps/details?id=com.ofivora.app">Google Play'den indir</a>
+<a href="https://apps.apple.com/app/id6833282931">App Store'dan indir</a>
+</div>
+<div class="ekranlar" tabindex="0" role="region" aria-label="Ekran görüntüleri">
+<img src="ekran/home.webp" alt="Ana sayfa: belge türleri, hızlı araçlar ve son açılanlar" width="600" height="1304" loading="lazy">
+<img src="ekran/pdf.webp" alt="PDF okuyucu: arama, not alma ve yazdırma" width="600" height="1304" loading="lazy">
+<img src="ekran/tools.webp" alt="Araçlar: PDF birleştir, böl, dönüştür, İmza ve Mühür" width="600" height="1304" loading="lazy">
+<img src="ekran/excel.webp" alt="Excel tablosunda hücre düzenleme ve formüller" width="600" height="1304" loading="lazy">
+<img src="ekran/word.webp" alt="Word belgesini açma ve düzenleme" width="600" height="1304" loading="lazy">
+<img src="ekran/files.webp" alt="Dosyalar: klasörler, son açılanlar, ZIP ve RAR" width="600" height="1304" loading="lazy">
+</div>
+<div class="kart">
+<h2>Yenilikler</h2>
+<ul>
+<li>PDF'te metni düzenle: sayfadaki yazıya dokun ve değiştir</li>
+<li>Seçerek sil: öğelere dokun ya da çevrelerine kutu çiz, hepsini tek seferde sil</li>
+<li>PDF'e şekil çiz (dikdörtgen, elips, çizgi, ok), görsel ekle ya da sayfadaki görseli değiştir</li>
+<li>Beyaz ya da siyah örtüyle bir alanı kapat</li>
+<li>Sonuçları kaydedilmemiş Excel formülleri açılışta hesaplanır</li>
+<li>Markdown (.md) ve HTML belgeleri ile EKAP'tan inen .doc ve .docx dosyaları açılır</li>
+<li>Yeni sürüm çıkınca uygulama haber verir</li>
+</ul>
+<small>Metin düzenleme, taranmış (fotoğraf olarak kaydedilmiş) sayfalarda çalışmaz. Örtü yazıyı yalnız gizler; altındaki
+metin dosyada kalır, bu yüzden gizli bilgiyi saklamak için örtüyü kullanma.</small>
+</div>
 <div class="kart">
 <h2>Neler var?</h2>
 <ul>
-<li>Belge görüntüleme: PDF, Word, Excel, PowerPoint, TXT, resimler; ZIP ve RAR arşivlerinin içi</li>
-<li>PDF araçları: birleştir, böl, sayfaları düzenle, dönüştür, PDF Lego Modu</li>
+<li>Belge görüntüleme: PDF, Word, Excel, PowerPoint, TXT, Markdown, HTML, resimler; ZIP ve RAR arşivlerinin içi</li>
+<li>PDF düzenleme: metin, silme, şekil, görsel, örtü, vurgulama ve PDF Lego Modu</li>
+<li>PDF araçları: birleştir, böl, sayfaları düzenle, dönüştür</li>
 <li>İmza ve mühür sihirbazı, filigran, PDF'e parola</li>
 <li>Mühendisler için Metraj &amp; Not ve Word'de formül</li>
 <li>Word'de metin, Excel'de hücre düzenleme</li>
 </ul>
+<small>Android 8 ve üstü, iOS 16 ve üstü. Belge açmak ücretsizdir; ücretsiz sürümde reklam gösterilir ve araçların günlük
+kullanımı sınırlıdır. Reklamsız ve Pro paketler yıllık aboneliktir.</small>
 </div>
 <div class="kart">
 <h2>Gizlilik ve destek</h2>
@@ -61,8 +95,13 @@ Belgelerin telefonunda açılır, hiçbir yere yüklenmez. Bütün araçlar inte
 </div>
 <div class="kart" lang="en">
 <h2>Master Office (English)</h2>
-<p>Open PDF, Word, Excel, PowerPoint, TXT and ZIP/RAR files; merge, split, sign and convert PDFs. Your documents open
-on your phone and are never uploaded. <a href="gizlilik.html">Privacy policy</a> ·
+<p>Open PDF, Word, Excel, PowerPoint, TXT and ZIP/RAR files; edit, merge, split, sign and convert PDFs. Your documents
+open on your phone and are never uploaded.</p>
+<p>New: edit the text on a PDF page, select and delete several items at once, draw shapes, add or replace pictures, and
+cover an area with a white or black box. Text editing does not work on scanned pages, and a cover box only hides the text
+under it, so do not use it to protect confidential information.</p>
+<p>Android 8 or later, iOS 16 or later. <a href="https://play.google.com/store/apps/details?id=com.ofivora.app">Google Play</a> ·
+<a href="https://apps.apple.com/app/id6833282931">App Store</a> · <a href="gizlilik.html">Privacy policy</a> ·
 <a href="mailto:info@marfen.com.tr">info@marfen.com.tr</a></p>
 </div>
 </main>
